@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Скан в PDF</string>
+    <string name="scan">Сканировать</string>
+    <string name="from_gallery">Из галереи</string>
+    <string name="search">Поиск по названию</string>
+    <string name="empty">Здесь появятся ваши документы.\nНаведите камеру на лист: края найдутся сами.</string>
+    <string name="nothing_found">Ничего не найдено</string>
+    <string name="details">%1$d стр. · %2$s · %3$s</string>
+    <string name="actions">Действия с документом</string>
+    <string name="share">Поделиться</string>
+    <string name="rename">Переименовать</string>
+    <string name="export">Сохранить на телефон</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_question">Удалить документ?</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="saved">PDF готов</string>
+    <string name="deleted">Документ удалён</string>
+    <string name="exported">Файл сохранён</string>
+    <string name="no_viewer">Нет программы для просмотра PDF</string>
+    <string name="scanner_unavailable">Сканер пока недоступен</string>
+    <string name="scanner_unavailable_text">При первом запуске нужен интернет: телефон загрузит модуль сканера из Google Play. Можно подождать и повторить или собрать PDF из фотографий.</string>
+    <string name="error_create">Не удалось создать PDF</string>
+    <string name="error_rename">Не удалось переименовать</string>
+    <string name="error_delete">Не удалось удалить</string>
+    <string name="error_export">Не удалось сохранить файл</string>
+</resources>
